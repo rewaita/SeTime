@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "setime-static",
+      "runtimeExecutable": "/usr/local/bin/node",
+      "runtimeArgs": ["/Users/reitow/Downloads/meme/SeTime/.claude/preview-server.js"],
+      "port": 8420
+    }
+  ]
+}
